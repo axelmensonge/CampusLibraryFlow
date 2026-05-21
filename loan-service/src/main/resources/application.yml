@@ -1,0 +1,10 @@
+server:
+  port: 8082
+spring:
+  application:
+    name: loan-service
+  datasource:
+    url: jdbc:h2:mem:loandb
+
+catalog:
+  url: http://localhost:8081
